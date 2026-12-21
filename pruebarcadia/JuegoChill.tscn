@@ -2,11 +2,19 @@
 
 [ext_resource type="Texture2D" uid="uid://bhd0r3ooisfap" path="res://dodge_the_creeps_2d_assets/dodge_the_creeps_2d_assets/art/playerGrey_walk1.png" id="1_ps4rx"]
 [ext_resource type="Script" uid="uid://codj13ngr40kc" path="res://juego_chill.gd" id="1_xrcxo"]
+[ext_resource type="Texture2D" uid="uid://e5vof378aywn" path="res://dodge_the_creeps_2d_assets/dodge_the_creeps_2d_assets/art/playerGrey_up1.png" id="2_0qm6q"]
 [ext_resource type="Texture2D" uid="uid://bnnw4ptdwm2km" path="res://dodge_the_creeps_2d_assets/dodge_the_creeps_2d_assets/art/playerGrey_walk2.png" id="2_xrcxo"]
+[ext_resource type="Texture2D" uid="uid://b48uva87phuo3" path="res://dodge_the_creeps_2d_assets/dodge_the_creeps_2d_assets/art/playerGrey_up2.png" id="3_y381g"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_uj1rb"]
 animations = [{
-"frames": [],
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_0qm6q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_y381g")
+}],
 "loop": 1,
 "name": &"up",
 "speed": 5.0

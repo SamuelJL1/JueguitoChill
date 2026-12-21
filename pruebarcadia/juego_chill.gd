@@ -35,4 +35,16 @@ func _process(delta):
 	#Ahora, actualicemos la posicion del nodo y limitemos la zona de movimiento del nodo
 	position += velocity * delta #Le sumamos a la posicion el vector de movimiento que tenemos muliplicado por delta, que se refiere a la longitud del frame
 	position = position.clamp(Vector2.ZERO, screen_size) #La funcion clamp() limita el movimiento del nodo, colocando limites en las coordenadas especificadas
-	
+	#Ahora acomodaremos las animaciones del nodo
+	if velocity.x != 0:
+		$AnimatedSprite2D.animation = "walk"
+		$AnimatedSprite2D.flip_v = false
+		$AnimatedSprite2D.flip_h = velocity.x < 0
+	elif velocity.y != 0:
+		$AnimatedSprite2D.animation = "up"
+		$AnimatedSprite2D.flip_v = velocity.y > 0
+	if velocity.x < 0:
+		$AnimatedSprite2D.flip_h = true
+	else:
+		$AnimatedSprite2D.flip_h = false
+		
