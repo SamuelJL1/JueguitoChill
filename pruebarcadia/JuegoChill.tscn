@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://ckv2m4xtx3wuv"]
 
 [ext_resource type="Texture2D" uid="uid://bhd0r3ooisfap" path="res://dodge_the_creeps_2d_assets/dodge_the_creeps_2d_assets/art/playerGrey_walk1.png" id="1_ps4rx"]
+[ext_resource type="Script" uid="uid://codj13ngr40kc" path="res://juego_chill.gd" id="1_xrcxo"]
 [ext_resource type="Texture2D" uid="uid://bnnw4ptdwm2km" path="res://dodge_the_creeps_2d_assets/dodge_the_creeps_2d_assets/art/playerGrey_walk2.png" id="2_xrcxo"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_uj1rb"]
@@ -27,6 +28,7 @@ radius = 27.0
 height = 70.0
 
 [node name="Player" type="Area2D" unique_id=544864141]
+script = ExtResource("1_xrcxo")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2058759366]
 scale = Vector2(0.5, 0.5)
