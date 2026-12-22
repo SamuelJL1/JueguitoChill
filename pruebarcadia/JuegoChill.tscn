@@ -45,3 +45,5 @@ animation = &"walk"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=768160432]
 shape = SubResource("CapsuleShape2D_kfclm")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

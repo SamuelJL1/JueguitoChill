@@ -1,5 +1,6 @@
 extends Area2D
 
+signal hit
 @export var speed = 400
 var screen_size
 
@@ -7,6 +8,8 @@ var screen_size
 func _ready() -> void:
 	screen_size = get_viewport_rect().size 	#get_viewport_rect devuelve un rect2, rectangulo alineado con sus ejes en un espacio 2d (Es decir, los lados son paralelos al eje X y el eje Y)
 											#size, en este caso, retorna un vector del tamaño de los lados de un rectangulo tomando como 0 la posicion de uno de los vertices del rectangulo
+	hide()
+
 
 # El metodo _process es un metodo que se llama en cada frame, sirve para verificar el estado de una instancia, frame, o momento donde el jugador puede realizar o no una accion
 # El paso a paso para verificar el proceso:
@@ -48,3 +51,14 @@ func _process(delta):
 	else:
 		$AnimatedSprite2D.flip_h = false
 		
+
+
+func _on_body_entered(body: Node2D) -> void:
+	hide() #Esconde, literal esconde
+	hit.emit() #Emitimos una señal con el .emit()
+	$CollisionShape2D.set_deferred("disabled", true) #el metodo set_deferred asigna valores al nodo/propiedad de nodo la cual hace referencia
+
+func start(pos):
+	position = pos
+	show()
+	$CollisionShape2D.disabled = false
