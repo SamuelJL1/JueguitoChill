@@ -59,6 +59,7 @@ metadata/_edit_group_ = true
 scale = Vector2(0.75, 0.75)
 sprite_frames = SubResource("SpriteFrames_pcqmr")
 animation = &"fly"
+frame_progress = 0.43225637
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1438151834]
 position = Vector2(0.99999857, -9.536743e-07)
